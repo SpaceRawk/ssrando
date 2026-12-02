@@ -831,7 +831,7 @@ class Rando:
         )
 
         weights = None
-        if ser == "Any Surface Region" or ser == "Any":
+        if ser in ["Any", "Any Surface Region", "Major Sky & Surface"]:
             # If we're not restricted to Bird Statues, weight entrances by inverse
             # number of eligible entrances in that region to penalize overly
             # entrance-dense regions like Skyloft
