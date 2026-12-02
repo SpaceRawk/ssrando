@@ -809,6 +809,12 @@ class Rando:
                             and values["subtype"] == "bird-statue-entrance"
                         )
                         or (
+                            ser == "Major Sky & Surface"
+                            and values.get("subtype", False)
+                            and values["subtype"]
+                            in ["major-sky-entrance", "bird-statue-entrance"]
+                        )
+                        or (
                             ser == "Any Surface Region"
                             and values.get("province") in TABLET_TO_PROVINCE.values()
                         )
