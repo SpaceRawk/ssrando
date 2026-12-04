@@ -260,7 +260,7 @@ Skyloft - Sparring Hall Right Door Exit:
 
 Goddess Statue - Entrance:
   type: entrance
-  subtype: major-sky-entrance
+  # subtype: major-sky-entrance    # Replace outside one with this once pedestal bug is fixed
   province: The Sky
   stage: F008r
   room: 0
@@ -277,6 +277,7 @@ Goddess Statue - Exit:
 
 Goddess Statue Entrance:
   type: entrance
+  subtype: major-sky-entrance
   province: The Sky
   stage: F000
   room: 0
