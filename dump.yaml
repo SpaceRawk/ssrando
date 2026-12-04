@@ -11603,13 +11603,13 @@ entrances:
     short_name: Skyloft - Sparring Hall Right Door Entrance
   \Skyloft\Upper Skyloft\Goddess Statue\Entrance:
     type: entrance
-    subtype: major-sky-entrance
     province: The Sky
     stage: F008r
     allowed_time_of_day: 3
     short_name: Goddess Statue - Entrance
   \Skyloft\Upper Skyloft\Goddess Statue Entrance:
     type: entrance
+    subtype: major-sky-entrance
     province: The Sky
     stage: F000
     allowed_time_of_day: 3
